@@ -34,7 +34,7 @@ export default function ReplyItem({...}:ReplyItemProps) {
 
 # Styled Component 태그 네이밍 컨벤션 
 
-## 박스요소 
+### 박스요소 
 1. Component 최상단 박스요소는 해당 Component이름에 접미사로 Container로 붙여준다.
 2. Container 내부에 박스요소는 깊어질수록 Wrapper > Area > Box > Body 순으로 사용한다.
 3. 하지만 Wrapper 보다 더 깊어지는 경우에는 Component 분리를 고려해보도록 한다. 
@@ -47,7 +47,7 @@ export default function ReplyItem({...}:ReplyItemProps) {
 </[컴포넌트명]+Container>
 ```
 
-## 리스트요소
+### 리스트요소
 `ul = List` `li = Item` 으로 접미사를 붙여준다.
 
 ``` javascript
@@ -58,13 +58,13 @@ ex)
 
 # 파일 네이밍 
 
-## Component 파일 네이밍
+### Component 파일 네이밍
 - Component는 파스칼케이스로 작성을 한다.
 - Component에 대한 Styled 파일은 해당 파일 네이밍에 `.styled`를 붙여준다
 
-## hooks, Redux Slice 파일 네이밍
+### hooks, Redux Slice 파일 네이밍
 hooks, Redux Slice는 카멜케이스로 작성을 한다.
-## 그 외 (page 파일, types 파일, util 파일 등등)
+### 그 외 (page 파일, types 파일, util 파일 등등)
 케밥케이스로 작성을 한다.
 
 
